@@ -1,3 +1,6 @@
+int getch() { return 0; }
+void putint(int n) {}
+
 int ints[10000];
 int intt;
 int chas[10000];

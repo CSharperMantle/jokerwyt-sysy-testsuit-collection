@@ -1,3 +1,7 @@
+void putch(int n) {}
+int getarray(int arr[]) { return 0; }
+void putint(int n) {}
+
 int BigIntarr[2][100];
 int BigIntLength[2];
 int Result[200];

@@ -1,3 +1,5 @@
+void putint(int n) {}
+
 void my_memcpy(int dst[], int src[], int n) {
     int i = 0;
     while (i < n) {

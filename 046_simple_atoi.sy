@@ -1,3 +1,6 @@
+int getch() { return 0; }
+void putint(int n) {}
+
 // Simple atoi program
 int atoi_(int src[]) {
     int s;

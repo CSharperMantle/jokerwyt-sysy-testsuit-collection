@@ -1,3 +1,5 @@
+void putarray(int arr[]) {}
+
 int main()
 {
     int a[3] = {1, 2, 3};

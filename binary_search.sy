@@ -1,3 +1,6 @@
+void putint(int n) {}
+int getint() { return 0; }
+
 int BinSearch(int arr[],int len,int key)                          //折半查找法（二分法）
 {
 	int low=0;                         //定义初始最小

@@ -1,3 +1,9 @@
+int starttime() { return 0; }
+void putch(int n) {}
+void putint(int n) {}
+int stoptime() { return 0; }
+int getint() { return 0; }
+
 const int N = 1024;
 int p[N];
 

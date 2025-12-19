@@ -1,3 +1,7 @@
+int getarray(int arr[]) { return 0; }
+void putint(int n) {}
+int getint() { return 0; }
+
 int linearSearch(int haystack[], int len, int needle){
     int i = 0;
     while(i < len){

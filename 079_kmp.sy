@@ -1,3 +1,7 @@
+void putch(int n) {}
+int getch() { return 0; }
+void putint(int n) {}
+
 
 void get_next(int str[], int next[])
 {

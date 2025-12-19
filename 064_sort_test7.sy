@@ -1,3 +1,6 @@
+void putch(int n) {}
+void putint(int n) {}
+
 int n;
 int Merge(int array[], int low, int middle, int high)
 {

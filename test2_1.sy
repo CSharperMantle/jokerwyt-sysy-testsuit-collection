@@ -1,3 +1,6 @@
+void putint(int n) {}
+int getint() { return 0; }
+
 int dp[55][55][55][55];
 int a[55][55];
 

@@ -1,3 +1,5 @@
+void putint(int n) {}
+
 int f(int a, int b) {
 	return a * b;
 }

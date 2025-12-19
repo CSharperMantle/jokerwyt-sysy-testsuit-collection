@@ -1,3 +1,6 @@
+void putch(int n) {}
+void putint(int n) {}
+
 int n;
 
 int counting_sort(int ini_arr[], int sorted_arr[], int n) {

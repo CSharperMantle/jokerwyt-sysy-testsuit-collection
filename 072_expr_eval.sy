@@ -1,3 +1,8 @@
+void putch(int n) {}
+int getch() { return 0; }
+void putint(int n) {}
+int getint() { return 0; }
+
 const int TOKEN_NUM = 0, TOKEN_OTHER = 1;
 int last_char = 32, num, other;
 int cur_token;

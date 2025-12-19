@@ -1,3 +1,7 @@
+void putch(int n) {}
+void putint(int n) {}
+int getint() { return 0; }
+
 int map1[110][110], i, j, k, l, m, n, p, vis[110][110], num;
 int just[110][110];
 int just2[110][110];

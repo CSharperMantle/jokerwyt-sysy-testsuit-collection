@@ -1,3 +1,7 @@
+int starttime() { return 0; }
+void putint(int n) {}
+int stoptime() { return 0; }
+
 int naive_powmod(int a, int b, int n) {
     int i = 0;
     int res = 1;

@@ -1,3 +1,5 @@
+void putint(int n) {}
+
 const int N = 10000;
 
 int long_array(int k) {

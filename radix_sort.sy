@@ -1,3 +1,8 @@
+void putarray(int arr[]) {}
+int starttime() { return 0; }
+int getarray(int arr[]) { return 0; }
+int stoptime() { return 0; }
+
 // 你可以用这个生成数据
 // import numpy as np
 //

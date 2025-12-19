@@ -1,3 +1,6 @@
+void putch(int n) {}
+void putint(int n) {}
+
 int enc(int a)
 {
    if(a>25)

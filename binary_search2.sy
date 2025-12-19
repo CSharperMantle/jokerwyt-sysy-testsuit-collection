@@ -1,3 +1,7 @@
+int getarray(int arr[]) { return 0; }
+void putint(int n) {}
+int getint() { return 0; }
+
 int fun(int arr[], int start, int end, int val)
 {
     int mid;

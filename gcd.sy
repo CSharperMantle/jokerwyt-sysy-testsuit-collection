@@ -1,3 +1,7 @@
+void putch(int n) {}
+void putint(int n) {}
+int getint() { return 0; }
+
 int gcd1(int m,int n)
 {    
     int t,r;    

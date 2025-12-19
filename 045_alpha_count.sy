@@ -1,3 +1,6 @@
+int getch() { return 0; }
+void putint(int n) {}
+
 // Count how many alpha in a string
 int main() {
     int string[500];

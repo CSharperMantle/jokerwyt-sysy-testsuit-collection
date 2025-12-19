@@ -1,3 +1,9 @@
+int starttime() { return 0; }
+void putch(int n) {}
+int getarray(int arr[]) { return 0; }
+void putint(int n) {}
+int stoptime() { return 0; }
+
 int median(int arr[], int N, int i, int j) {
     if (i == N / 2 || i == (N + 1) / 2) {
         return i;

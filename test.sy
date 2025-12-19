@@ -1,3 +1,5 @@
+void putint(int n) {}
+
 int i = -20;
 int func(int n) {
   if (n <= 9) {

@@ -1,3 +1,6 @@
+void putarray(int arr[]) {}
+int getarray(int arr[]) { return 0; }
+
 int buf[2][100];
 
 // sort [l, r)

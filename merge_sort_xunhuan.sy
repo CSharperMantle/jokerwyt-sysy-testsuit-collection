@@ -1,3 +1,7 @@
+void putarray(int arr[]) {}
+void putch(int n) {}
+int getint() { return 0; }
+
 int a[1000];
 
 /* L = 左边起始位置, R = 右边起始位置, RightEnd = 右边终点位置*/ 

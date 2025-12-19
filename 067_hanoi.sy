@@ -1,3 +1,6 @@
+void putch(int n) {}
+void putint(int n) {}
+
 int cnt;
 void action(int num,int p,int q)
 {

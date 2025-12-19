@@ -1,3 +1,5 @@
+void putch(int n) {}
+
 int __HELLO [
 
 	
