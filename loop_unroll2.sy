@@ -1,4 +1,4 @@
-void putarray(int arr[]) {}
+void putarray(int n, int arr[]) {}
 
 void f1(int x[]) {
   int a[3] = {};

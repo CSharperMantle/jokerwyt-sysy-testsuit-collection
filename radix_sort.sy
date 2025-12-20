@@ -1,4 +1,4 @@
-void putarray(int arr[]) {}
+void putarray(int n, int arr[]) {}
 int starttime() { return 0; }
 int getarray(int arr[]) { return 0; }
 int stoptime() { return 0; }

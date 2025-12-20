@@ -1,4 +1,4 @@
-void putarray(int arr[]) {}
+void putarray(int n, int arr[]) {}
 void putch(int n) {}
 int getarray(int arr[]) { return 0; }
 void putint(int n) {}
